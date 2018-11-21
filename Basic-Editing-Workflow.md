@@ -5,7 +5,7 @@
 3. The changes are live on Digital.gov and in the APIs
 3. The changes are reflected in Workflow
 
-#### Here are the basics from a user's perspective
+### Here are the basics from a user's perspective
 1. I need a way to find the page that I want to edit
 1. I need a way to edit the page — either through GitHub's editor directly or an interface
 1. Help guide me through creating a pull request with explainer copy + screenshots
