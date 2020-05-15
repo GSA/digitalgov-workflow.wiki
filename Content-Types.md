@@ -2,7 +2,7 @@
 
 Fields:
 * Kicker -  
-The kicker is the short descriptive text displayed above the title. Ex. "DAP LEARNING SERIES, 10X, OR VIDEO (the default) once a youtube_id is added.
+The kicker is the short descriptive text displayed above the title. Ex. "DAP LEARNING SERIES, 10X, OR VIDEO (the default once a youtube_id is added).
 
 * Topics -  
 This field is a select list which allows you to pick topics from the ones available on the platform. Start typing in the topic and then choose from the list of items displayed to you. Do not enter a new topic here, only choose from the ones available. You can see the full list of current platform topics on the digital.gov [topics page](https://digital.gov/topics/). A good practice is to look at a previous event that is similar and choose the same topics as that event.  
