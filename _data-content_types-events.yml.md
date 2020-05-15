@@ -1,0 +1,1 @@
+Shouldn't have a weight added. If an event does have a weight of 1, it will appear at the end of the upcoming list instead of correct chrono order on the events page. 
