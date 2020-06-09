@@ -10,4 +10,8 @@ The topics that you choose here are used to populate the Event sidebar. If the s
 If the topics don't pre-populate (shows `No results found`) when you start typing then it is likely that the topics API is broken and needs repaired. Please add a GitHub issue or post in slack.
 
 * Weight -   
-In general, weight determines the visibility of the page on the platform. For events, adding a weight isn't needed. Events will display without a weight of 1. In fact, adding a weight of 1 to the events will actually cause some unwanted side effects where the event will appear at the end of the upcoming list instead of correct chronological order on the Events page. 
+In general, weight determines the visibility of the page on the platform. This behaves differently for each content type.
+
+For events, adding a weight isn't needed. Events will display without a weight of 1. In fact, adding a weight of 1 to the events will actually cause some unwanted side effects where the event will appear at the end of the upcoming list instead of correct chronological order on the Events page. 
+
+For news, adding a weight isn't needed. News posts will display without a weight. Adding a weight of 1 to the new post will make it "sticky" on the home page. Meaning it will display above any other posts with no weight.
